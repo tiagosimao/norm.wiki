@@ -11,7 +11,7 @@ Norm module to handle SQL transaction declaration and execution
 <dependency>
   <groupId>org.irenical.norm</groupId>
   <artifactId>norm-transaction</artifactId>
-  <version>0.3.2</version>
+  <version>0.4.0</version>
 </dependency>
 ```
 
